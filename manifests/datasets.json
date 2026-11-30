@@ -1,0 +1,10 @@
+{
+  "train": {
+    "questions": 7473,
+    "sha256": "e4d55e3d6235eba665069457fa78f92bce4b1ec037ec8d0c75009ab6ceb4fb87"
+  },
+  "test": {
+    "questions": 1319,
+    "sha256": "b2c201cf8ed6468780a98d94e851160d7d5343da3dbbaad382e3d5d9bc452723"
+  }
+}

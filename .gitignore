@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+runs/
+data/
+models/
+checkpoints/
+*.pt
+*.safetensors
+*.parquet
+*.log
+.env

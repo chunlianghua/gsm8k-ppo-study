@@ -1,0 +1,18 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "packages": {
+    "torch": "2.11.0+cu130",
+    "vllm": "0.24.0",
+    "transformers": "5.9.0",
+    "flash-attn": "2.8.4+20260610.cu130torch2110cxx11abitrue.fb02fc.sm80sm89sm90sm100",
+    "ray": "2.55.1",
+    "datasets": "5.0.0",
+    "pyarrow": "24.0.0",
+    "numpy": "2.4.6",
+    "tensordict": "0.10.0",
+    "torchdata": "0.11.0"
+  },
+  "verl_commit": "1876b06d0a3e4e71e06230be10af14492ca8a75b"
+}

@@ -1,0 +1,56 @@
+{
+  "split": "test",
+  "questions": 1319,
+  "sample_count_per_question": 16,
+  "total_completions": 21104,
+  "correct_rate": 0.2910348749052312,
+  "histogram_of_correct_counts": {
+    "0": 307,
+    "1": 189,
+    "2": 110,
+    "3": 89,
+    "4": 67,
+    "5": 73,
+    "6": 64,
+    "7": 58,
+    "8": 59,
+    "9": 42,
+    "10": 54,
+    "11": 51,
+    "12": 44,
+    "13": 43,
+    "14": 39,
+    "15": 21,
+    "16": 9
+  },
+  "buckets": {
+    "easy": {
+      "correct_count_range": [
+        11,
+        16
+      ],
+      "questions": 207
+    },
+    "medium": {
+      "correct_count_range": [
+        6,
+        10
+      ],
+      "questions": 277
+    },
+    "hard": {
+      "correct_count_range": [
+        2,
+        5
+      ],
+      "questions": 339
+    },
+    "very_hard": {
+      "correct_count_range": [
+        0,
+        1
+      ],
+      "questions": 496
+    }
+  }
+}
